@@ -1,17 +1,21 @@
-# Location Sharing Prototype
+# Browser Location Demo
 
-A browser and Python proof of concept that requests a visitor's location, reverse-geocodes the coordinates, and emails an approximate address.
+A transparent, consent-based example of the browser Geolocation API. Coordinates stay in the browser and are neither stored nor transmitted by the application.
 
-> Private security review: the page is styled as a payment receipt, while the API collects location data. Do not use it to mislead visitors or collect location without clear, explicit consent. It is not a payment verification service.
+## Behavior
 
-## Components
+The visitor opts in with a checkbox and presses **Show my location**. The browser then requests its own location permission. A clear button removes the displayed result. Denied permissions and unavailable geolocation are handled visibly.
 
-- Static HTML page in `public/`.
-- Python endpoint in `api/send-location.py`.
-- Environment-based email configuration.
+## Run locally
 
-## Configuration
+```sh
+python -m http.server 8000 --directory public
+```
 
-The endpoint expects sender, recipient, and mail-provider credentials through environment variables. Do not place credentials in source code. The Vercel configuration targets the Python endpoint.
+Open `http://localhost:8000`. Geolocation requires a secure context; localhost is supported by browsers. No API key, email account, or dataset is required.
 
-This repository is not recommended for public portfolio pins.
+## Deployment and privacy
+
+The existing Vercel configuration serves the page. The former `/send-location` endpoint responds with HTTP 410 and never processes or forwards coordinates. Verify the deployed version separately before assuming a previously published page has been replaced.
+
+This is an educational interface. Coordinates are rounded for display, and the result is unsuitable for navigation or emergency services.
