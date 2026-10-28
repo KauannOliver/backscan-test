@@ -7,6 +7,12 @@
     }
   },
   "rewrites": [
-    { "source": "/send-location", "destination": "/api/send-location" }
-  ]
+    {
+      "source": "/send-location",
+      "destination": "/api/send-location"
+    }
+  ],
+  "git": {
+    "deploymentEnabled": false
+  }
 }
