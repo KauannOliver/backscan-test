@@ -20,7 +20,7 @@ The existing Vercel configuration serves the page. The former `/send-location` e
 
 This is an educational interface. Coordinates are rounded for display, and the result is unsuitable for navigation or emergency services.
 
-Git-triggered Vercel deployment is disabled in the included web configurations. Verify the deployed version separately.
+Git-triggered Vercel deployment is disabled in the included web configurations.
 
 ## License
 
