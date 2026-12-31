@@ -20,12 +20,7 @@ The existing Vercel configuration serves the page. The former `/send-location` e
 
 This is an educational interface. Coordinates are rounded for display, and the result is unsuitable for navigation or emergency services.
 
-
-## Snapshot review
-
-Coordinates remain in the browser. The legacy forwarding endpoint returns HTTP 410 and does not process or forward coordinates. Browser permission is explicit; this is a local demonstration, not a tracking service.
-
-Git-triggered Vercel deployment is disabled in the included web configurations. This update publishes source and documentation only.
+Git-triggered Vercel deployment is disabled in the included web configurations. Verify the deployed version separately.
 
 ## License
 
